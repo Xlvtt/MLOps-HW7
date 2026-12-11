@@ -1,0 +1,27 @@
+{
+  "timestamp_utc": "2026-12-11T17:22:19.060800+00:00",
+  "model_file": "/Users/big_serious_man/Desktop/никитк/Projects/MLOps/HW7/models/Qwen2.5-0.5B-Instruct-Q4_K_M.gguf",
+  "model_bytes": 397808192,
+  "model_sha256": "6eb923e7d26e9cea28811e1a8e852009b21242fb157b26149d3b188f3a8c8653",
+  "server_executable": "/opt/homebrew/bin/llama-server",
+  "python": "3.9.6",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "machine": "arm64",
+  "processor": "arm",
+  "temperature": 0.0,
+  "repeats": 3,
+  "ctx_size": 16384,
+  "quant_guess_from_filename": "Q4_K_M",
+  "llama_server_version": "version: 1.1.1 (build 12977, commit 1579b0254)\nbuilt with AppleClang 21.0.0.21000401 for Darwin arm64",
+  "available_devices": "Available devices:\n  BLAS: Accelerate (0 MiB, 0 MiB free)\n  MTL0: Apple M2 Max (53084 MiB, 53083 MiB free)\n",
+  "hardware": {
+    "Model Name": "MacBook Pro",
+    "Model Identifier": "Mac14,5",
+    "Chip": "Apple M2 Max",
+    "Total Number of Cores": "12 (8 Performance and 4 Efficiency)",
+    "Memory": "64 GB"
+  },
+  "note": "The grid runs with --no-cache-prompt to isolate its variables. Three long-prompt cache rows run in a separate fresh server with --cache-prompt enabled.",
+  "grid_server_parameters": "-c 16384 -np 3 -ngl {0|99} -dev MTL0 --temp 0.0 --no-cache-prompt",
+  "cache_server_parameters": "-c 16384 -np 3 -ngl {0|99} -dev MTL0 --temp 0.0 --cache-prompt"
+}
